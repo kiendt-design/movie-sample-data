@@ -47,11 +47,13 @@ Chứa 20 bản ghi phim chuẩn hóa phục vụ grid/list/carousel.
 
 * **Metadata:** `id`, `title`, `overview`, `language`, `releaseDate`, `popularity`, `voteAverage`, `voteCount`.
 * **Bộ ảnh (`images`):**
-  * `backdropClean`: Ảnh nền gốc chất lượng cao không text (16:9).
+  * `backdropClean`: Ảnh nền gốc chất lượng cao không text (16:9 - 1280x720px).
   * `backdropBlur`: Ảnh nền Gaussian Blur & giảm sáng 60% làm ambient background.
   * `posterClean`: Poster crop 2:3 từ backdrop (Center crop).
-  * `posterLanscape`: Ảnh banner ngang.
-  * `posterPotrait`: Poster dọc chuẩn rạp.
+  * `posterLandscape`: Poster ngang tỷ lệ 16:9 tối ưu cho card/list (`width = 420px`, 420x236px).
+  * `posterPortrait`: Poster dọc tỷ lệ 2:3 tối ưu cho card/list (`width = 240px`, 240x360px).
+  * `posterLanscape`: Ảnh banner ngang gốc (legacy).
+  * `posterPotrait`: Poster dọc chuẩn rạp gốc (legacy).
 
 #### Sample Item:
 ```json
@@ -65,11 +67,13 @@ Chứa 20 bản ghi phim chuẩn hóa phục vụ grid/list/carousel.
   "voteAverage": 6.5,
   "voteCount": 1856,
   "images": {
-    "backdropClean": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/main/backdrop-cleans/8YFL5QQVPy3AgrEQxNYVSgiPEbe.jpg",
-    "backdropBlur": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/main/backdrop-blur/8YFL5QQVPy3AgrEQxNYVSgiPEbe.jpg",
-    "posterClean": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/main/poster-cleans/8YFL5QQVPy3AgrEQxNYVSgiPEbe.jpg",
-    "posterLanscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/main/backdrop-cleans/8YFL5QQVPy3AgrEQxNYVSgiPEbe.jpg",
-    "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/main/posters/ngl2FKBlU4fhbdsrtdom9LVLBXw.jpg"
+    "backdropClean": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-cleans/8YFL5QQVPy3AgrEQxNYVSgiPEbe.jpg",
+    "backdropBlur": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-blur/8YFL5QQVPy3AgrEQxNYVSgiPEbe.jpg",
+    "posterClean": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-cleans/8YFL5QQVPy3AgrEQxNYVSgiPEbe.jpg",
+    "posterLanscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-cleans/8YFL5QQVPy3AgrEQxNYVSgiPEbe.jpg",
+    "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/ngl2FKBlU4fhbdsrtdom9LVLBXw.jpg",
+    "posterLandscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-landscapes/8YFL5QQVPy3AgrEQxNYVSgiPEbe.jpg",
+    "posterPortrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-portraits/ngl2FKBlU4fhbdsrtdom9LVLBXw.jpg"
   }
 }
 ```
@@ -98,7 +102,9 @@ movie-sample-data/
 ├── backdrop-blur/            # Ảnh nền mờ (Gaussian Blur + dim 60%)
 ├── backdrop-cleans/          # Ảnh nền gốc không text (16:9)
 ├── poster-cleans/            # Poster crop 2:3 từ backdrop
-├── posters/                  # Poster dọc chính thức (2:3)
+├── poster-landscapes/        # Poster ngang 16:9 resize width=420px (420x236)
+├── poster-portraits/         # Poster dọc 2:3 resize width=240px (240x360)
+├── posters/                  # Poster dọc chính thức gốc (2:3)
 ├── buttons/                  # Files ảnh nút điều hướng
 ├── tags/                     # Files ảnh tag/badge
 ├── titles/                   # Files ảnh title treatment logo

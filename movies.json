@@ -6,7 +6,9 @@
             "backdropBlur": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-blur/8YFL5QQVPy3AgrEQxNYVSgiPEbe.jpg",
             "posterClean": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-cleans/8YFL5QQVPy3AgrEQxNYVSgiPEbe.jpg",
             "posterLanscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-cleans/8YFL5QQVPy3AgrEQxNYVSgiPEbe.jpg",
-            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/ngl2FKBlU4fhbdsrtdom9LVLBXw.jpg"
+            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/ngl2FKBlU4fhbdsrtdom9LVLBXw.jpg",
+            "posterLandscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-landscapes/8YFL5QQVPy3AgrEQxNYVSgiPEbe.jpg",
+            "posterPortrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-portraits/ngl2FKBlU4fhbdsrtdom9LVLBXw.jpg"
         },
         "language": "en",
         "title": "Ant-Man and the Wasp: Quantumania",
@@ -23,7 +25,9 @@
             "backdropBlur": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-blur/iJQIbOPm81fPEGKt5BPuZmfnA54.jpg",
             "posterClean": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-cleans/iJQIbOPm81fPEGKt5BPuZmfnA54.jpg",
             "posterLanscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-cleans/iJQIbOPm81fPEGKt5BPuZmfnA54.jpg",
-            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg"
+            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg",
+            "posterLandscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-landscapes/iJQIbOPm81fPEGKt5BPuZmfnA54.jpg",
+            "posterPortrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-portraits/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg"
         },
         "language": "en",
         "title": "The Super Mario Bros. Movie",
@@ -40,7 +44,9 @@
             "backdropBlur": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-blur/nDxJJyA5giRhXx96q1sWbOUjMBI.jpg",
             "posterClean": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-cleans/nDxJJyA5giRhXx96q1sWbOUjMBI.jpg",
             "posterLanscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-cleans/nDxJJyA5giRhXx96q1sWbOUjMBI.jpg",
-            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/2VK4d3mqqTc7LVZLnLPeRiPaJ71.jpg"
+            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/2VK4d3mqqTc7LVZLnLPeRiPaJ71.jpg",
+            "posterLandscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-landscapes/nDxJJyA5giRhXx96q1sWbOUjMBI.jpg",
+            "posterPortrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-portraits/2VK4d3mqqTc7LVZLnLPeRiPaJ71.jpg"
         },
         "language": "en",
         "title": "Shazam! Fury of the Gods",
@@ -57,7 +63,9 @@
             "backdropBlur": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-blur/ovM06PdF3M8wvKb06i4sjW3xoww.jpg",
             "posterClean": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-cleans/ovM06PdF3M8wvKb06i4sjW3xoww.jpg",
             "posterLanscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-cleans/ovM06PdF3M8wvKb06i4sjW3xoww.jpg",
-            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg"
+            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg",
+            "posterLandscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-landscapes/ovM06PdF3M8wvKb06i4sjW3xoww.jpg",
+            "posterPortrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-portraits/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg"
         },
         "language": "en",
         "title": "Avatar: The Way of Water",
@@ -74,7 +82,9 @@
             "backdropBlur": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-blur/xwA90BwZXTh8ke3CVsQlj8EOkFr.jpg",
             "posterClean": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-cleans/xwA90BwZXTh8ke3CVsQlj8EOkFr.jpg",
             "posterLanscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-cleans/xwA90BwZXTh8ke3CVsQlj8EOkFr.jpg",
-            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/7yyFEsuaLGTPul5UkHc5BhXnQ0k.jpg"
+            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/7yyFEsuaLGTPul5UkHc5BhXnQ0k.jpg",
+            "posterLandscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-landscapes/xwA90BwZXTh8ke3CVsQlj8EOkFr.jpg",
+            "posterPortrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-portraits/7yyFEsuaLGTPul5UkHc5BhXnQ0k.jpg"
         },
         "language": "en",
         "title": "The Last Kingdom: Seven Kings Must Die",
@@ -91,7 +101,9 @@
             "backdropBlur": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-blur/5i6SjyDbDWqyun8klUuCxrlFbyw.jpg",
             "posterClean": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-cleans/5i6SjyDbDWqyun8klUuCxrlFbyw.jpg",
             "posterLanscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-cleans/5i6SjyDbDWqyun8klUuCxrlFbyw.jpg",
-            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/cvsXj3I9Q2iyyIo95AecSd1tad7.jpg"
+            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/cvsXj3I9Q2iyyIo95AecSd1tad7.jpg",
+            "posterLandscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-landscapes/5i6SjyDbDWqyun8klUuCxrlFbyw.jpg",
+            "posterPortrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-portraits/cvsXj3I9Q2iyyIo95AecSd1tad7.jpg"
         },
         "language": "en",
         "title": "Creed III",
@@ -108,7 +120,9 @@
             "backdropBlur": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-blur/7bWxAsNPv9CXHOhZbJVlj2KxgfP.jpg",
             "posterClean": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-cleans/7bWxAsNPv9CXHOhZbJVlj2KxgfP.jpg",
             "posterLanscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-cleans/7bWxAsNPv9CXHOhZbJVlj2KxgfP.jpg",
-            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/mIBCtPvKZQlxubxKMeViO2UrP3q.jpg"
+            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/mIBCtPvKZQlxubxKMeViO2UrP3q.jpg",
+            "posterLandscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-landscapes/7bWxAsNPv9CXHOhZbJVlj2KxgfP.jpg",
+            "posterPortrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-portraits/mIBCtPvKZQlxubxKMeViO2UrP3q.jpg"
         },
         "language": "en",
         "title": "Evil Dead Rise",
@@ -125,7 +139,9 @@
             "backdropBlur": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-blur/bT3IpP7OopgiVuy6HCPOWLuaFAd.jpg",
             "posterClean": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-cleans/bT3IpP7OopgiVuy6HCPOWLuaFAd.jpg",
             "posterLanscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-cleans/bT3IpP7OopgiVuy6HCPOWLuaFAd.jpg",
-            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/s1VzVhXlqsevi8zeCMG9A16nEUf.jpg"
+            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/s1VzVhXlqsevi8zeCMG9A16nEUf.jpg",
+            "posterLandscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-landscapes/bT3IpP7OopgiVuy6HCPOWLuaFAd.jpg",
+            "posterPortrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-portraits/s1VzVhXlqsevi8zeCMG9A16nEUf.jpg"
         },
         "language": "en",
         "title": "Murder Mystery 2",
@@ -142,7 +158,9 @@
             "backdropBlur": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-blur/ouB7hwclG7QI3INoYJHaZL4vOaa.jpg",
             "posterClean": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-cleans/ouB7hwclG7QI3INoYJHaZL4vOaa.jpg",
             "posterLanscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-cleans/ouB7hwclG7QI3INoYJHaZL4vOaa.jpg",
-            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/kuf6dutpsT0vSVehic3EZIqkOBt.jpg"
+            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/kuf6dutpsT0vSVehic3EZIqkOBt.jpg",
+            "posterLandscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-landscapes/ouB7hwclG7QI3INoYJHaZL4vOaa.jpg",
+            "posterPortrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-portraits/kuf6dutpsT0vSVehic3EZIqkOBt.jpg"
         },
         "language": "en",
         "title": "Puss in Boots: The Last Wish",
@@ -159,7 +177,9 @@
             "backdropBlur": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-blur/h8gHn0OzBoaefsYseUByqsmEDMY.jpg",
             "posterClean": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-cleans/h8gHn0OzBoaefsYseUByqsmEDMY.jpg",
             "posterLanscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-cleans/h8gHn0OzBoaefsYseUByqsmEDMY.jpg",
-            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/vZloFAK7NmvMGKE7VkF5UHaz0I.jpg"
+            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/vZloFAK7NmvMGKE7VkF5UHaz0I.jpg",
+            "posterLandscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-landscapes/h8gHn0OzBoaefsYseUByqsmEDMY.jpg",
+            "posterPortrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-portraits/vZloFAK7NmvMGKE7VkF5UHaz0I.jpg"
         },
         "language": "en",
         "title": "John Wick: Chapter 4",
@@ -176,7 +196,9 @@
             "backdropBlur": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-blur/nDmPjKLqLwWyd4Ssti8HCdhW5cZ.jpg",
             "posterClean": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-cleans/nDmPjKLqLwWyd4Ssti8HCdhW5cZ.jpg",
             "posterLanscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-cleans/nDmPjKLqLwWyd4Ssti8HCdhW5cZ.jpg",
-            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/qVzRt8c2v4gGBYsnaflXVVeQ9Lh.jpg"
+            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/qVzRt8c2v4gGBYsnaflXVVeQ9Lh.jpg",
+            "posterLandscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-landscapes/nDmPjKLqLwWyd4Ssti8HCdhW5cZ.jpg",
+            "posterPortrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-portraits/qVzRt8c2v4gGBYsnaflXVVeQ9Lh.jpg"
         },
         "language": "en",
         "title": "Adrenaline",
@@ -193,7 +215,9 @@
             "backdropBlur": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-blur/a2tys4sD7xzVaogPntGsT1ypVoT.jpg",
             "posterClean": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-cleans/a2tys4sD7xzVaogPntGsT1ypVoT.jpg",
             "posterLanscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-cleans/a2tys4sD7xzVaogPntGsT1ypVoT.jpg",
-            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/gOnmaxHo0412UVr1QM5Nekv1xPi.jpg"
+            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/gOnmaxHo0412UVr1QM5Nekv1xPi.jpg",
+            "posterLandscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-landscapes/a2tys4sD7xzVaogPntGsT1ypVoT.jpg",
+            "posterPortrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-portraits/gOnmaxHo0412UVr1QM5Nekv1xPi.jpg"
         },
         "language": "en",
         "title": "Cocaine Bear",
@@ -210,7 +234,9 @@
             "backdropBlur": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-blur/54IXMMEQKlkPXHqPExWy98UBmtE.jpg",
             "posterClean": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-cleans/54IXMMEQKlkPXHqPExWy98UBmtE.jpg",
             "posterLanscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-cleans/54IXMMEQKlkPXHqPExWy98UBmtE.jpg",
-            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/sP6AO11a7jWgsmT9T8j9EGIWAaZ.jpg"
+            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/sP6AO11a7jWgsmT9T8j9EGIWAaZ.jpg",
+            "posterLandscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-landscapes/54IXMMEQKlkPXHqPExWy98UBmtE.jpg",
+            "posterPortrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-portraits/sP6AO11a7jWgsmT9T8j9EGIWAaZ.jpg"
         },
         "language": "es",
         "title": "The Communion Girl",
@@ -227,7 +253,9 @@
             "backdropBlur": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-blur/eSVu1FvGPy86TDo4hQbpuHx55DJ.jpg",
             "posterClean": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-cleans/eSVu1FvGPy86TDo4hQbpuHx55DJ.jpg",
             "posterLanscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-cleans/eSVu1FvGPy86TDo4hQbpuHx55DJ.jpg",
-            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/rzRb63TldOKdKydCvWJM8B6EkPM.jpg"
+            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/rzRb63TldOKdKydCvWJM8B6EkPM.jpg",
+            "posterLandscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-landscapes/eSVu1FvGPy86TDo4hQbpuHx55DJ.jpg",
+            "posterPortrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-portraits/rzRb63TldOKdKydCvWJM8B6EkPM.jpg"
         },
         "language": "en",
         "title": "65",
@@ -244,7 +272,9 @@
             "backdropBlur": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-blur/tFaC1Fb1sv1dALB0i9Avi76MHmn.jpg",
             "posterClean": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-cleans/tFaC1Fb1sv1dALB0i9Avi76MHmn.jpg",
             "posterLanscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-cleans/tFaC1Fb1sv1dALB0i9Avi76MHmn.jpg",
-            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/uDsvma9dAwnDPVuCFi99YpWvBk0.jpg"
+            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/uDsvma9dAwnDPVuCFi99YpWvBk0.jpg",
+            "posterLandscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-landscapes/tFaC1Fb1sv1dALB0i9Avi76MHmn.jpg",
+            "posterPortrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-portraits/uDsvma9dAwnDPVuCFi99YpWvBk0.jpg"
         },
         "language": "nl",
         "title": "Pirates Down the Street II: The Ninjas from Across",
@@ -261,7 +291,9 @@
             "backdropBlur": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-blur/rPSJAElGxOTko1zK6uIlYnTMFxN.jpg",
             "posterClean": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-cleans/rPSJAElGxOTko1zK6uIlYnTMFxN.jpg",
             "posterLanscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-cleans/rPSJAElGxOTko1zK6uIlYnTMFxN.jpg",
-            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/nGwFsB6EXUCr21wzPgtP5juZPSv.jpg"
+            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/nGwFsB6EXUCr21wzPgtP5juZPSv.jpg",
+            "posterLandscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-landscapes/rPSJAElGxOTko1zK6uIlYnTMFxN.jpg",
+            "posterPortrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-portraits/nGwFsB6EXUCr21wzPgtP5juZPSv.jpg"
         },
         "language": "en",
         "title": "Gangs of Lagos",
@@ -278,7 +310,9 @@
             "backdropBlur": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-blur/5Y5pz0NX7SZS9036I733F7uNcwK.jpg",
             "posterClean": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-cleans/5Y5pz0NX7SZS9036I733F7uNcwK.jpg",
             "posterLanscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-cleans/5Y5pz0NX7SZS9036I733F7uNcwK.jpg",
-            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/9JBEPLTPSm0d1mbEcLxULjJq9Eh.jpg"
+            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/9JBEPLTPSm0d1mbEcLxULjJq9Eh.jpg",
+            "posterLandscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-landscapes/5Y5pz0NX7SZS9036I733F7uNcwK.jpg",
+            "posterPortrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-portraits/9JBEPLTPSm0d1mbEcLxULjJq9Eh.jpg"
         },
         "language": "en",
         "title": "The Pope's Exorcist",
@@ -295,7 +329,9 @@
             "backdropBlur": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-blur/m1fgGSLK0WvRpzM1AmZu38m0Tx8.jpg",
             "posterClean": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-cleans/m1fgGSLK0WvRpzM1AmZu38m0Tx8.jpg",
             "posterLanscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-cleans/m1fgGSLK0WvRpzM1AmZu38m0Tx8.jpg",
-            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/gbGHezV6yrhua0KfAgwrknSOiIY.jpg"
+            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/gbGHezV6yrhua0KfAgwrknSOiIY.jpg",
+            "posterLandscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-landscapes/m1fgGSLK0WvRpzM1AmZu38m0Tx8.jpg",
+            "posterPortrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-portraits/gbGHezV6yrhua0KfAgwrknSOiIY.jpg"
         },
         "language": "en",
         "title": "Supercell",
@@ -312,7 +348,9 @@
             "backdropBlur": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-blur/tYcmm8XtzRdcT6kliCbHuWwLCwB.jpg",
             "posterClean": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-cleans/tYcmm8XtzRdcT6kliCbHuWwLCwB.jpg",
             "posterLanscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-cleans/tYcmm8XtzRdcT6kliCbHuWwLCwB.jpg",
-            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/taYgn3RRpCGlTGdaGQvnSIOzXFy.jpg"
+            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/taYgn3RRpCGlTGdaGQvnSIOzXFy.jpg",
+            "posterLandscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-landscapes/tYcmm8XtzRdcT6kliCbHuWwLCwB.jpg",
+            "posterPortrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-portraits/taYgn3RRpCGlTGdaGQvnSIOzXFy.jpg"
         },
         "language": "ko",
         "title": "Kill Boksoon",
@@ -329,7 +367,9 @@
             "backdropBlur": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-blur/eNJhWy7xFzR74SYaSJHqJZuroDm.jpg",
             "posterClean": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-cleans/eNJhWy7xFzR74SYaSJHqJZuroDm.jpg",
             "posterLanscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-cleans/eNJhWy7xFzR74SYaSJHqJZuroDm.jpg",
-            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/qNz4l8UgTkD8rlqiKZ556pCJ9iO.jpg"
+            "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/qNz4l8UgTkD8rlqiKZ556pCJ9iO.jpg",
+            "posterLandscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-landscapes/eNJhWy7xFzR74SYaSJHqJZuroDm.jpg",
+            "posterPortrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-portraits/qNz4l8UgTkD8rlqiKZ556pCJ9iO.jpg"
         },
         "language": "en",
         "title": "Attack on Titan",

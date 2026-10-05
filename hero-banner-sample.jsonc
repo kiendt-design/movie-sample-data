@@ -17,8 +17,8 @@
       // Chu kỳ tự động chuyển slide tính bằng ms (FSD: 3000ms - 10000ms)
       "interval": 5000,
 
-      // Tỷ lệ khung hình banner theo Figma: 3:4 (368x480px). Hỗ trợ: 16:9, 4:3, 5:4, 3:4
-      "aspectRatio": "3:4",
+      // Tỷ lệ khung hình banner: 2:3. Hỗ trợ: 16:9, 4:3, 5:4, 3:4, 2:3
+      "aspectRatio": "2:3",
 
       // Cấu hình cụm chỉ báo trượt banner
       "indicators": {
@@ -96,12 +96,12 @@
         {
           "tagId": "tag_multi_lang",
           "text": "Multi-language",
-          "alt": "Đa ngôn ngữ" // Nhãn ngôn ngữ
+          "alt": "Multi-language" // Nhãn ngôn ngữ
         },
         {
           "tagId": "tag_dubbed",
           "text": "Dubbed",
-          "alt": "Lồng tiếng" // Nhãn hình thức thuyết minh
+          "alt": "Dubbed" // Nhãn hình thức thuyết minh
         }
       ],
 
