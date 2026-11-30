@@ -45,7 +45,7 @@ Payload mẫu chuẩn cấp cao nhất cho màn hình Home, ánh xạ chính xá
 ### 2. `movies.json` (Catalog Metadata)
 Chứa 20 bản ghi phim chuẩn hóa phục vụ grid/list/carousel.
 
-* **Metadata:** `id`, `title`, `overview`, `language`, `releaseDate`, `popularity`, `voteAverage`, `voteCount`.
+* **Metadata:** `id`, `title`, `overview`, `language`, `releaseDate`, `popularity`, `voteAverage`, `voteCount`, `streamUrl` (HLS `.m3u8` sample stream).
 * **Bộ ảnh (`images`):**
   * `backdropClean`: Ảnh nền gốc chất lượng cao không text (16:9 - 1280x720px).
   * `backdropBlur`: Ảnh nền Gaussian Blur & giảm sáng 60% làm ambient background.
@@ -66,6 +66,7 @@ Chứa 20 bản ghi phim chuẩn hóa phục vụ grid/list/carousel.
   "popularity": 9272.643,
   "voteAverage": 6.5,
   "voteCount": 1856,
+  "streamUrl": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
   "images": {
     "backdropClean": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-cleans/8YFL5QQVPy3AgrEQxNYVSgiPEbe.jpg",
     "backdropBlur": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-blur/8YFL5QQVPy3AgrEQxNYVSgiPEbe.jpg",

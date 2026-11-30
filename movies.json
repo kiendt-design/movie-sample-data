@@ -16,7 +16,8 @@
         "popularity": 9272.643,
         "releaseDate": "2023-02-15",
         "voteAverage": 6.5,
-        "voteCount": 1856
+        "voteCount": 1856,
+        "streamUrl": "https://cph-p2p-msl.akamaized.net/hls/live/2000341/test/master.m3u8"
     },
     {
         "id": 502356,
@@ -35,7 +36,8 @@
         "popularity": 7212.464,
         "releaseDate": "2023-04-05",
         "voteAverage": 7.5,
-        "voteCount": 1435
+        "voteCount": 1435,
+        "streamUrl": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
     },
     {
         "id": 594767,
@@ -54,7 +56,8 @@
         "popularity": 4319.273,
         "releaseDate": "2023-03-15",
         "voteAverage": 6.8,
-        "voteCount": 1203
+        "voteCount": 1203,
+        "streamUrl": "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8"
     },
     {
         "id": 76600,
@@ -73,7 +76,8 @@
         "popularity": 3471.132,
         "releaseDate": "2022-12-14",
         "voteAverage": 7.7,
-        "voteCount": 7519
+        "voteCount": 7519,
+        "streamUrl": "https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_adv_example_hevc/master.m3u8"
     },
     {
         "id": 948713,
@@ -92,7 +96,8 @@
         "popularity": 3162.414,
         "releaseDate": "2023-04-14",
         "voteAverage": 7.4,
-        "voteCount": 226
+        "voteCount": 226,
+        "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
     },
     {
         "id": 677179,
@@ -111,7 +116,8 @@
         "popularity": 2865.256,
         "releaseDate": "2023-03-01",
         "voteAverage": 7.3,
-        "voteCount": 1183
+        "voteCount": 1183,
+        "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
     },
     {
         "id": 713704,
@@ -130,7 +136,8 @@
         "popularity": 1898.367,
         "releaseDate": "2023-04-12",
         "voteAverage": 6.9,
-        "voteCount": 192
+        "voteCount": 192,
+        "streamUrl": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
     },
     {
         "id": 638974,
@@ -149,7 +156,8 @@
         "popularity": 1855.858,
         "releaseDate": "2023-03-28",
         "voteAverage": 6.6,
-        "voteCount": 856
+        "voteCount": 856,
+        "streamUrl": "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8"
     },
     {
         "id": 315162,
@@ -168,7 +176,8 @@
         "popularity": 1407.152,
         "releaseDate": "2022-12-07",
         "voteAverage": 8.3,
-        "voteCount": 5326
+        "voteCount": 5326,
+        "streamUrl": "https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_adv_example_hevc/master.m3u8"
     },
     {
         "id": 603692,
@@ -187,7 +196,8 @@
         "popularity": 1312.743,
         "releaseDate": "2023-03-22",
         "voteAverage": 8,
-        "voteCount": 1202
+        "voteCount": 1202,
+        "streamUrl": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
     },
     {
         "id": 1048300,
@@ -206,7 +216,8 @@
         "popularity": 1269.765,
         "releaseDate": "2022-12-15",
         "voteAverage": 4,
-        "voteCount": 4
+        "voteCount": 4,
+        "streamUrl": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
     },
     {
         "id": 804150,
@@ -225,7 +236,8 @@
         "popularity": 1223.954,
         "releaseDate": "2023-02-22",
         "voteAverage": 6.4,
-        "voteCount": 873
+        "voteCount": 873,
+        "streamUrl": "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8"
     },
     {
         "id": 1008005,
@@ -244,7 +256,8 @@
         "popularity": 1191.393,
         "releaseDate": "2023-02-10",
         "voteAverage": 6.3,
-        "voteCount": 55
+        "voteCount": 55,
+        "streamUrl": "https://cph-p2p-msl.akamaized.net/hls/live/2000341/test/master.m3u8"
     },
     {
         "id": 700391,
@@ -263,7 +276,8 @@
         "popularity": 1189.997,
         "releaseDate": "2023-03-02",
         "voteAverage": 6.3,
-        "voteCount": 752
+        "voteCount": 752,
+        "streamUrl": "https://cph-p2p-msl.akamaized.net/hls/live/2000341/test/master.m3u8"
     },
     {
         "id": 946310,
@@ -282,7 +296,8 @@
         "popularity": 1145.777,
         "releaseDate": "2022-04-20",
         "voteAverage": 6.2,
-        "voteCount": 21
+        "voteCount": 21,
+        "streamUrl": "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8"
     },
     {
         "id": 1104040,
@@ -301,7 +316,8 @@
         "popularity": 1133.317,
         "releaseDate": "2023-04-07",
         "voteAverage": 5.6,
-        "voteCount": 20
+        "voteCount": 20,
+        "streamUrl": "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8"
     },
     {
         "id": 758323,
@@ -320,7 +336,8 @@
         "popularity": 1103.242,
         "releaseDate": "2023-04-05",
         "voteAverage": 6.5,
-        "voteCount": 142
+        "voteCount": 142,
+        "streamUrl": "https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_adv_example_hevc/master.m3u8"
     },
     {
         "id": 842945,
@@ -339,7 +356,8 @@
         "popularity": 962.106,
         "releaseDate": "2023-03-17",
         "voteAverage": 6.4,
-        "voteCount": 122
+        "voteCount": 122,
+        "streamUrl": "https://cph-p2p-msl.akamaized.net/hls/live/2000341/test/master.m3u8"
     },
     {
         "id": 849869,
@@ -358,7 +376,8 @@
         "popularity": 956.601,
         "releaseDate": "2023-02-17",
         "voteAverage": 6.8,
-        "voteCount": 184
+        "voteCount": 184,
+        "streamUrl": "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8"
     },
     {
         "id": 1033219,
@@ -377,6 +396,7 @@
         "popularity": 875.796,
         "releaseDate": "2022-09-30",
         "voteAverage": 6.1,
-        "voteCount": 104
+        "voteCount": 104,
+        "streamUrl": "https://cph-p2p-msl.akamaized.net/hls/live/2000341/test/master.m3u8"
     }
 ]
