@@ -51,9 +51,10 @@ Chứa 20 bản ghi phim chuẩn hóa phục vụ grid/list/carousel.
   * `backdropBlur`: Ảnh nền Gaussian Blur & giảm sáng 60% làm ambient background.
   * `posterClean`: Poster crop 2:3 từ backdrop (Center crop).
   * `posterLandscape`: Poster ngang tỷ lệ 16:9 tối ưu cho card/list (`width = 420px`, 420x236px).
-  * `posterPortrait`: Poster dọc tỷ lệ 2:3 tối ưu cho card/list (`width = 240px`, 240x360px).
+  * `posterPortraitSmall`: Poster dọc tỷ lệ 2:3 tối ưu cho card/list (`width = 240px`, 240x360px).
+  * `posterPortrait`: Poster dọc chuẩn rạp gốc (2:3).
   * `posterLanscape`: Ảnh banner ngang gốc (legacy).
-  * `posterPotrait`: Poster dọc chuẩn rạp gốc (legacy).
+  * `titleImage`: Title treatment logo PNG nền trong suốt, tách tự động từ `posterPortrait` (OCR + SAM).
 
 #### Sample Item:
 ```json
@@ -72,9 +73,10 @@ Chứa 20 bản ghi phim chuẩn hóa phục vụ grid/list/carousel.
     "backdropBlur": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-blur/8YFL5QQVPy3AgrEQxNYVSgiPEbe.jpg",
     "posterClean": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-cleans/8YFL5QQVPy3AgrEQxNYVSgiPEbe.jpg",
     "posterLanscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/backdrop-cleans/8YFL5QQVPy3AgrEQxNYVSgiPEbe.jpg",
-    "posterPotrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/ngl2FKBlU4fhbdsrtdom9LVLBXw.jpg",
+    "posterPortrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/posters/ngl2FKBlU4fhbdsrtdom9LVLBXw.jpg",
     "posterLandscape": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-landscapes/8YFL5QQVPy3AgrEQxNYVSgiPEbe.jpg",
-    "posterPortrait": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-portraits/ngl2FKBlU4fhbdsrtdom9LVLBXw.jpg"
+    "posterPortraitSmall": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/poster-portraits/ngl2FKBlU4fhbdsrtdom9LVLBXw.jpg",
+    "titleImage": "https://raw.githubusercontent.com/kiendt-design/movie-sample-data/refs/heads/main/title-images/ngl2FKBlU4fhbdsrtdom9LVLBXw.png"
   }
 }
 ```
@@ -106,11 +108,13 @@ movie-sample-data/
 ├── poster-landscapes/        # Poster ngang 16:9 resize width=420px (420x236)
 ├── poster-portraits/         # Poster dọc 2:3 resize width=240px (240x360)
 ├── posters/                  # Poster dọc chính thức gốc (2:3)
+├── title-images/             # Title logo PNG trong suốt tách từ posters/ (images.titleImage)
 ├── buttons/                  # Files ảnh nút điều hướng
 ├── tags/                     # Files ảnh tag/badge
 ├── titles/                   # Files ảnh title treatment logo
 ├── process_images.py         # Script tải & tiền xử lý tối ưu ảnh
-└── process_blur.py           # Script xử lý blur & dim backdrop
+├── process_blur.py           # Script xử lý blur & dim backdrop
+└── extract_title.py          # Script tách title logo (titleImage) từ poster
 ```
 
 ---
@@ -132,3 +136,23 @@ const movies = await moviesRes.json();
 ```bash
 curl -s https://raw.githubusercontent.com/kiendt-design/movie-sample-data/main/hero-banner-sample.jsonc
 ```
+
+---
+
+## 🖼️ Tái tạo `title-images/` (`extract_title.py`)
+
+Tách title logo PNG nền trong suốt từ poster: định vị bằng OCR (RapidOCR/PaddleOCR) → tách nền bằng SAM 2.1 (box prompt, fallback classic-guided) hoặc xử lý ảnh cổ điển.
+
+```bash
+pip install opencv-python-headless numpy rapidocr-onnxruntime
+pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu && pip install ultralytics   # cho --matting sam
+
+python extract_title.py posters/*.jpg -o out --matting sam        # output: out/<poster_id>_title.png
+```
+
+Override đã dùng khi sinh bộ ảnh hiện tại (poster chữ tối trên nền sáng):
+
+| Poster | Tham số |
+| :--- | :--- |
+| Evil Dead Rise (`mIBCtPvKZQlxubxKMeViO2UrP3q`) | `--polarity dark` (classic) |
+| Kill Boksoon (`taYgn3RRpCGlTGdaGQvnSIOzXFy`) | `--polarity dark --box 30,65,445,150` (classic) |
